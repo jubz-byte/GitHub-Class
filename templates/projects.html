@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects - Portfolio</title>
     <link rel="stylesheet" href="/static/css/style.css">
 </head>
+
 <body>
     <!-- Navigation -->
     <nav class="navbar">
@@ -42,9 +44,9 @@
         <div class="container">
             <p>&copy; 2026 My Portfolio. All rights reserved.</p>
             <div class="social-links">
-                <a href="https://github.com/The90sInc">GitHub</a>
-                <a href="https://x.com/The90sInc">Twitter</a>
-                <a href="https://www.linkedin.com/in/emmanuelokunlola/">LinkedIn</a>
+                <a href="https://github.com/jubz-byte">GitHub</a>
+                <a href="https://www.instagram.com/jub_rilll/">Instagram</a>
+                <a href="https://www.facebook.com/profile.php?id=61583281660277">Facebook</a>
             </div>
         </div>
     </footer>
@@ -56,7 +58,7 @@
                 const response = await fetch('/api/projects');
                 const projects = await response.json();
                 const container = document.getElementById('projects-container');
-                
+
                 projects.forEach(project => {
                     const projectCard = document.createElement('div');
                     projectCard.className = 'project-card';
@@ -89,4 +91,5 @@
         document.addEventListener('DOMContentLoaded', loadProjects);
     </script>
 </body>
+
 </html>
